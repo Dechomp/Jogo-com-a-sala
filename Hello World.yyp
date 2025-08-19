@@ -35,8 +35,10 @@
   },
   "name":"Hello World",
   "resources":[
+    {"id":{"name":"objColetavel","path":"objects/objColetavel/objColetavel.yy",},},
     {"id":{"name":"objPlayer","path":"objects/objPlayer/objPlayer.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"rmFase1","path":"rooms/rmFase1/rmFase1.yy",},},
+    {"id":{"name":"rmFase2","path":"rooms/rmFase2/rmFase2.yy",},},
     {"id":{"name":"sprDinheiro","path":"sprites/sprDinheiro/sprDinheiro.yy",},},
     {"id":{"name":"sprPlayer","path":"sprites/sprPlayer/sprPlayer.yy",},},
     {"id":{"name":"sprPlayerAndando","path":"sprites/sprPlayerAndando/sprPlayerAndando.yy",},},
@@ -44,7 +46,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rmFase1","path":"rooms/rmFase1/rmFase1.yy",},},
+    {"roomId":{"name":"rmFase2","path":"rooms/rmFase2/rmFase2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
